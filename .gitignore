@@ -23,6 +23,9 @@
 # misc
 .DS_Store
 *.pem
+*.db
+*.db-*
+loki.db*
 
 # debug
 npm-debug.log*
